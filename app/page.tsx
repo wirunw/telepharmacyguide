@@ -189,9 +189,15 @@ export default function Home() {
           <div className="hidden items-center gap-2 sm:flex">
             <Link
               className="rounded-full border border-slate-200 bg-white px-5 py-2 text-sm font-semibold text-slate-800 transition hover:border-teal-300 hover:text-teal-800"
+              href="/app-prototype"
+            >
+              App prototype
+            </Link>
+            <Link
+              className="rounded-full border border-slate-200 bg-white px-5 py-2 text-sm font-semibold text-slate-800 transition hover:border-teal-300 hover:text-teal-800"
               href="/prototype"
             >
-              เปิด prototype
+              Workflow
             </Link>
             <a
               className="rounded-full bg-slate-950 px-5 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-teal-800"
@@ -219,21 +225,21 @@ export default function Home() {
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link
                 className="rounded-full bg-slate-950 px-7 py-3 text-center text-sm font-semibold text-white shadow-lg shadow-slate-900/20 transition hover:bg-teal-800"
+                href="/app-prototype"
+              >
+                เปิด App prototype
+              </Link>
+              <Link
+                className="rounded-full border border-slate-300 bg-white px-7 py-3 text-center text-sm font-semibold text-slate-800 transition hover:border-teal-400 hover:text-teal-800"
                 href="/prototype"
               >
-                เปิด prototype
+                Workflow prototype
               </Link>
               <a
                 className="rounded-full bg-teal-700 px-7 py-3 text-center text-sm font-semibold text-white shadow-lg shadow-teal-700/20 transition hover:bg-teal-800"
                 href="#workflow"
               >
                 ดู workflow หลัก
-              </a>
-              <a
-                className="rounded-full border border-slate-300 bg-white px-7 py-3 text-center text-sm font-semibold text-slate-800 transition hover:border-teal-400 hover:text-teal-800"
-                href="#mvp"
-              >
-                MVP scope
               </a>
             </div>
           </div>

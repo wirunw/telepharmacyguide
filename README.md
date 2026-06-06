@@ -5,6 +5,7 @@ Static Sites homepage for the Thailand Telepharmacy Platform requirements.
 ## Scope
 
 - Thai-first executive landing page
+- Role-login app prototype at `/app-prototype`
 - Interactive static prototype at `/prototype`
 - Static homepage route at `/`
 - No database, authentication, upload, teleconsultation, claim, or dispensing workflows
