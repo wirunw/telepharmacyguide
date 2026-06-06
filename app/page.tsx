@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const principles = [
   {
     title: "Patient safety first",
@@ -184,12 +186,20 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <a
-            className="hidden rounded-full bg-slate-950 px-5 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-teal-800 sm:inline-flex"
-            href="#pilot"
-          >
-            ดูแนวทาง pilot
-          </a>
+          <div className="hidden items-center gap-2 sm:flex">
+            <Link
+              className="rounded-full border border-slate-200 bg-white px-5 py-2 text-sm font-semibold text-slate-800 transition hover:border-teal-300 hover:text-teal-800"
+              href="/prototype"
+            >
+              เปิด prototype
+            </Link>
+            <a
+              className="rounded-full bg-slate-950 px-5 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-teal-800"
+              href="#pilot"
+            >
+              ดูแนวทาง pilot
+            </a>
+          </div>
         </nav>
 
         <div className="mx-auto grid max-w-7xl items-center gap-12 py-20 lg:grid-cols-[1.05fr_0.95fr] lg:py-28">
@@ -207,6 +217,12 @@ export default function Home() {
               โรงพยาบาล payer และผู้ป่วยที่มี digital literacy แตกต่างกัน
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+              <Link
+                className="rounded-full bg-slate-950 px-7 py-3 text-center text-sm font-semibold text-white shadow-lg shadow-slate-900/20 transition hover:bg-teal-800"
+                href="/prototype"
+              >
+                เปิด prototype
+              </Link>
               <a
                 className="rounded-full bg-teal-700 px-7 py-3 text-center text-sm font-semibold text-white shadow-lg shadow-teal-700/20 transition hover:bg-teal-800"
                 href="#workflow"

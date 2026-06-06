@@ -5,6 +5,7 @@ Static Sites homepage for the Thailand Telepharmacy Platform requirements.
 ## Scope
 
 - Thai-first executive landing page
+- Interactive static prototype at `/prototype`
 - Static homepage route at `/`
 - No database, authentication, upload, teleconsultation, claim, or dispensing workflows
 - `.openai/hosting.json` keeps optional D1 and R2 bindings set to `null`
