@@ -17,6 +17,19 @@ npm run dev
 npm run build
 ```
 
+## Deployment
+
+The default scripts target Vercel's standard Next.js build:
+
+- `npm run build` creates `.next/`
+- `npm run start` runs `next start`
+
+Sites / Cloudflare-compatible builds remain available separately:
+
+- `npm run sites:build`
+- `npm run sites:dev`
+- `npm run sites:start`
+
 ## Content Source
 
 The homepage summarizes `Thailand Telepharmacy Platform Requirements.docx`.
